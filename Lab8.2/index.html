@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dautrang.css">
+    <style>
+        /* Ảnh banner trải rộng 100% */
+        .main > div:first-child img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Khung sản phẩm màu xanh lá dùng Grid 12 cột */
+        .sanpham {
+            background-color: #008000;
+            max-width: 1100px;
+            margin: 15px auto;
+            padding: 25px 20px;
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 20px;
+        }
+
+        /* Mỗi thẻ chiếm 3 cột (4 thẻ x 3 cột = 12 cột) */
+        .the-sp {
+            grid-column: span 3;
+            background-color: #ffffff;
+            border-radius: 5px;
+            padding: 15px 12px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            font-family: "Times New Roman", Times, serif;
+            transition: all 0.25s ease;
+        }
+
+        /* Viền phát sáng đỏ nhẹ khi rê chuột vào */
+        .the-sp:hover {
+            box-shadow: inset 0 0 12px rgba(255, 0, 0, 0.55), 0 0 8px rgba(255, 0, 0, 0.4);
+        }
+
+        /* Nhãn giảm giá -10% */
+        .giam-gia {
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-color: #e60000;
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-bottom-right-radius: 3px;
+        }
+
+        /* Khung ảnh sản phẩm */
+        .hinh-sp {
+            width: 100%;
+            height: 170px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+        }
+
+        .hinh-sp img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        /* Tên sản phẩm */
+        .thong-tin-sp h4 {
+            color: #008000;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        /* Mô tả */
+        .thong-tin-sp .mo-ta {
+            color: #222222;
+            font-size: 13.5px;
+            margin-bottom: 10px;
+        }
+
+        /* Giá bán */
+        .gia {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            margin-bottom: 12px;
+        }
+
+        .gia-moi {
+            color: #e60000;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .gia-cu {
+            color: #777777;
+            text-decoration: line-through;
+            font-size: 14px;
+        }
+
+        /* 2 nút bấm chia bằng Grid */
+        .nut-bam {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+        }
+
+        .nut-bam .btn {
+            background-color: #008000;
+            color: #ffffff;
+            text-decoration: none;
+            text-align: center;
+            font-size: 13px;
+            padding: 7px 4px;
+            border-radius: 4px;
+            transition: background-color 0.2s ease;
+        }
+
+        .nut-bam .btn:hover {
+            background-color: #005c00;
+        }
+        @media screen and (max-width: 900px){
+            .dautrang{
+                padding: 15px 30px;
+            }
+        .phai{
+            gap: 20px;
+            }
+        }
+        @media screen and(max-width:600px){
+            .dautrang{
+            padding: 15px 20px;
+            }
+            .khung{
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="dautrang">
+        <div class="khung">
+          <div class="trai">
+            <h3>NUTIFARM</h3>
+          </div>  
+          <div class="phai">
+          <a href="#" class="muc">HOME</a>
+          <a href="#" class="muc">SHOP</a>
+          <a href="#" class="muc">ABOUT</a>
+          <a href="#" class="muc">BLOG</a>
+          <a href="#" class="muc">CONTACT</a>
+          </div>
+        </div>
+    </header>
+    <main>
+        <div class="main">
+           <div><img src="banner.png" alt="Banner"></div>
+           <div class="sanpham">
+                <!-- Sản phẩm 1 -->
+                <div class="the-sp">
+                    <span class="giam-gia">-10%</span>
+                    <div class="hinh-sp">
+                        <img src="sp1.png" alt="Cà chua Đà Lạt">
+                    </div>
+                    <div class="thong-tin-sp">
+                        <h4>Cà chua Đà Lạt</h4>
+                        <p class="mo-ta">Trái to, trồng theo chuẩn Vietgap</p>
+                        <div class="gia">
+                            <span class="gia-moi">20000 VND</span>
+                            <span class="gia-cu">22000 VND</span>
+                        </div>
+                        <div class="nut-bam">
+                            <a href="#" class="btn">Xem chi tiết</a>
+                            <a href="#" class="btn">Mua ngay</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 2 -->
+                <div class="the-sp">
+                    <span class="giam-gia">-10%</span>
+                    <div class="hinh-sp">
+                        <img src="sp2.png" alt="Cam Đà Lạt">
+                    </div>
+                    <div class="thong-tin-sp">
+                        <h4>Cam Đà Lạt</h4>
+                        <p class="mo-ta">Trái to, trồng theo chuẩn Vietgap</p>
+                        <div class="gia">
+                            <span class="gia-moi">20000 VND</span>
+                            <span class="gia-cu">22000 VND</span>
+                        </div>
+                        <div class="nut-bam">
+                            <a href="#" class="btn">Xem chi tiết</a>
+                            <a href="#" class="btn">Mua ngay</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 3 -->
+                <div class="the-sp">
+                    <div class="hinh-sp">
+                        <img src="sp3.png" alt="Chanh dây Đà Lạt">
+                    </div>
+                    <div class="thong-tin-sp">
+                        <h4>Chanh dây Đà Lạt</h4>
+                        <p class="mo-ta">Trái to, trồng theo chuẩn Vietgap</p>
+                        <div class="gia">
+                            <span class="gia-moi">20000 VND</span>
+                        </div>
+                        <div class="nut-bam">
+                            <a href="#" class="btn">Xem chi tiết</a>
+                            <a href="#" class="btn">Mua ngay</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sản phẩm 4 -->
+                <div class="the-sp">
+                    <div class="hinh-sp">
+                        <img src="sp4.png" alt="Cherry nhập khẩu">
+                    </div>
+                    <div class="thong-tin-sp">
+                        <h4>Cherry nhập khẩu</h4>
+                        <p class="mo-ta">Trái to, nhập từ Mỹ</p>
+                        <div class="gia">
+                            <span class="gia-moi">30000 VND</span>
+                        </div>
+                        <div class="nut-bam">
+                            <a href="#" class="btn">Xem chi tiết</a>
+                            <a href="#" class="btn">Mua ngay</a>
+                        </div>
+                    </div>
+                </div>
+           </div>
+        </div>
+    </main>
+</body>
+</html>

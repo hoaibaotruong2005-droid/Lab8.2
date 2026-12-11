@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.dautrang{
+    background-color: green;
+    width: 100%;
+    padding: 18px 80px;
+}
+.khung{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.trai h3 {
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+}
+.phai{
+    display: flex;
+    gap:35px
+}
+.phai .muc{
+    color: #ffffff;
+    text-decoration: none;
+    padding-bottom: 5px;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+}
+.phai .muc:hover{
+    color: #ff6b6b;
+    border-bottom: 2px solid #ffff00;
+}
